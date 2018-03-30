@@ -1,5 +1,3 @@
-# ObservableCollection Filtering
-
 **Collection:** WhereObservatorCollection<T>
 **Extension method:** ObservatorCollectionExtensions.Where(source, predicate)
 
